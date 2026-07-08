@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>飛利浦星視界Plus 7.2L 氣炸鍋 - 長輩專屬料理指引</title>
+  
+  <!-- SEO Meta Tags -->
+  <meta name="description" content="專為銀髮族與高齡長輩設計的飛利浦星視界Plus 7.2L 蒸氣透視海星氣炸鍋料理指南。提供大字體、語音朗讀、簡單直覺的蒸、蒸炸、氣炸料理步驟與使用清潔教學。">
+  <meta name="keywords" content="飛利浦氣炸鍋, 7.2L氣炸鍋, 蒸氣氣炸鍋, 銀髮族料理, 長輩食譜, 語音朗讀食譜">
+  
+  <!-- CSS Link -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="size-large">
+
+  <!-- Accessible Header with Sticky Controls -->
+  <header>
+    <div class="container header-inner">
+      <div class="brand">
+        <span class="brand-icon">🍳</span>
+        <div class="brand-title">飛利浦 7.2L 氣炸鍋料理指引</div>
+      </div>
+      <div class="controls" id="textSizeSelector">
+        <span class="controls-label">字體大小：</span>
+        <button class="size-btn" data-size="normal" id="btnSizeNormal">一般</button>
+        <button class="size-btn active" data-size="large" id="btnSizeLarge">放大</button>
+        <button class="size-btn" data-size="xlarge" id="btnSizeXlarge">特大</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    
+    <!-- Hero Banner with Generated Image -->
+    <section class="hero" id="introSection">
+      <div class="hero-content">
+        <span class="hero-tag">銀髮長輩專屬設計 👵👴</span>
+        <h1 class="hero-title">飛利浦星視界Plus<br>蒸氣透視海星氣炸鍋 7.2L</h1>
+        <p class="hero-desc">
+          親愛的長輩您好！本網頁特別為您設計了<strong>大字體</strong>與<strong>語音朗讀</strong>功能。
+          在這裡，您可以輕鬆查看如何利用這台擁有「蒸氣透視窗」與「大容量」的氣炸鍋，做出既營養又美味的料理！
+        </p>
+      </div>
+      <div class="hero-img-container">
+        <img src="assets/airfryer_main.png" alt="飛利浦星視界Plus 7.2L 氣炸鍋在溫馨廚房的情境照片" class="hero-img" id="heroImage">
+      </div>
+    </section>
+
+    <!-- Section 1: Tactile Modes (Tabs) -->
+    <section class="modes-section" id="modeSection">
+      <h2 class="section-title">請選擇一種「烹調模式」</h2>
+      <div class="mode-selector">
+        <div class="mode-card active" data-mode="steam" id="modeCardSteam">
+          <div class="mode-icon">♨️</div>
+          <div class="mode-name">1. 純蒸模式</div>
+          <div class="mode-desc">高溫純蒸氣，鎖水鮮嫩<br>（適合蒸魚、蔬菜）</div>
+        </div>
+        <div class="mode-card" data-mode="steamFry" id="modeCardSteamFry">
+          <div class="mode-icon">💨🔥</div>
+          <div class="mode-name">2. 蒸炸模式</div>
+          <div class="mode-desc">先蒸熟後氣炸，外酥內多汁<br>（適合烤雞、雞翅）</div>
+        </div>
+        <div class="mode-card" data-mode="airFry" id="modeCardAirFry">
+          <div class="mode-icon">🍟</div>
+          <div class="mode-name">3. 氣炸模式</div>
+          <div class="mode-desc">熱風逼油，焦脆酥香<br>（適合烤地瓜、脆皮魚排）</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 2: Ingredients Grid -->
+    <section class="ingredients-section" id="ingredientsSection">
+      <h2 class="section-title">請點選您想料理的「食材」</h2>
+      <div class="ingredients-grid">
+        <!-- Rendered dynamically by script.js -->
+      </div>
+    </section>
+
+    <!-- Section 3: Hardware Guide (Philips specific features) -->
+    <section class="hardware-section" id="hardwareGuideSection">
+      <h2 class="section-title">這台氣炸鍋有什麼特別？（操作小秘訣）</h2>
+      <div class="hardware-grid">
+        <div class="hw-card" id="hwCardWindow">
+          <div class="hw-header">
+            <div class="hw-icon">👁️</div>
+            <h3 class="hw-title">「蒸氣透視窗」不用拉開炸籃</h3>
+          </div>
+          <p class="hw-desc">
+            烹調過程中，您可以隨時點按面板上的「燈泡」按鈕，直接透過前方的防霧視窗看食材熟了沒、有沒有烤焦。這樣就不需要反覆拉開鍋體，水分才不會流失喔！
+          </p>
+        </div>
+        <div class="hw-card" id="hwCardStarfish">
+          <div class="hw-header">
+            <div class="hw-icon">⭐</div>
+            <h3 class="hw-title">「海星底盤」受熱超均勻</h3>
+          </div>
+          <p class="hw-desc">
+            炸籃底部特有的海星形狀凹槽，可以引導熱風高速反射，讓底部的食材也能均勻受熱。因此，您在烤雞或烤魚時，<strong>「完全不需要中途拉出來翻面」</strong>，省時又安全！
+          </p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Recipe Detail Overlay Modal -->
+  <div class="recipe-modal" id="recipeModal">
+    <div class="recipe-modal-content">
+      <button class="close-modal" id="closeModal" aria-label="關閉視窗">❌</button>
+      
+      <div class="modal-header">
+        <span class="modal-tag" id="modalTag">【純蒸】健康無油</span>
+        <div class="modal-title-row">
+          <h2 id="modalTitle">黃金地瓜 (蕃薯)</h2>
+          <button class="read-aloud-btn" id="readAloudBtn">
+            <span>唸給我聽</span> 🔊
+          </button>
+        </div>
+      </div>
+
+      <!-- Temperature & Time Cards -->
+      <div class="param-grid">
+        <div class="param-card">
+          <span class="param-label">設定溫度 🌡️</span>
+          <span class="param-value" id="modalTemp">100°C</span>
+        </div>
+        <div class="param-card">
+          <span class="param-label">設定時間 ⏱️</span>
+          <span class="param-value" id="modalTime">25 分鐘</span>
+        </div>
+      </div>
+
+      <!-- Ingredients Prep -->
+      <div class="instruction-section">
+        <h3>1. 食材準備 🥬</h3>
+        <p style="margin-top: 8px;" id="modalPrep">地瓜清洗乾淨，不用去皮，整顆放入炸籃即可。</p>
+      </div>
+
+      <!-- Cooking Steps -->
+      <div class="instruction-section">
+        <h3 class="instruction-title">2. 料理步驟 👨‍🍳</h3>
+        <ol class="steps-list" id="modalSteps">
+          <!-- Rendered dynamically by script.js -->
+        </ol>
+      </div>
+
+      <!-- Feature Callout -->
+      <div class="special-features-callout">
+        <span class="callout-icon">💡</span>
+        <div class="callout-content">
+          <h3>本模式料理特色：</h3>
+          <p id="modalFeatureText" style="font-size: 0.95em; margin-top: 4px; color: var(--text-muted);">
+            使用純蒸氣模式，鎖住地瓜本身的天然甘甜與水分，軟糯好入口。
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <p>© 2026 飛利浦氣炸鍋銀髮推廣專案組</p>
+      <p style="font-size: 0.95em; opacity: 0.8; margin-top: 5px;">本網頁為無障礙、長輩友善設計，如有任何問題歡迎詢問家人協助</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
+
+
+
+
+
